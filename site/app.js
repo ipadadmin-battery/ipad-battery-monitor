@@ -217,7 +217,7 @@
           const url = old || unknown || warning ? jamfUrlOf(d) : '';
           return `<div class="slot-cell"><button class="slot ${tier ? tier.cls : ''} status-${severity} ${old ? 'stale' : ''} ${soft ? 'soft' : ''} ${unknown ? 'unknown' : ''} ${warning ? 'flag' : ''} ${secondary ? 'has-secondary' : ''}"
             style="--c:${color(d)};--p:${Math.max(0, Math.min(100, Number(d.battery) || 0))};--o:${d.flags.includes('night') || d.flags.includes('persist') ? 'var(--night)' : color(d)}" data-id="${esc(d.id)}" type="button" title="${esc(label)}" aria-label="${esc(label)}">
-            <span class="slot-top"><span class="n">${slotNo(d)}</span><span class="slot-state" aria-hidden="true">${secondary || (old || unknown ? '?' : warning ? '!' : '·')}</span></span>
+            <span class="slot-top"><span class="n">${esc(d.name || slotNo(d))}</span><span class="slot-state" aria-hidden="true">${secondary || (old || unknown ? '?' : warning ? '!' : '·')}</span></span>
             <span class="v">${unknown ? '—' : d.battery}<small>${unknown ? '' : '%'}</small></span>
             ${stateText ? `<span class="slot-status" aria-hidden="true">${stateText}</span>` : ''}
             <span class="pixel-meter" aria-hidden="true"><span class="pixel-meter-fill"></span></span>
