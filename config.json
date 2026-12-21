@@ -29,7 +29,7 @@
     { "prefix": "L", "label": "L車", "kind": "student" },
     { "prefix": "M", "label": "M車", "kind": "student" },
     { "prefix": "N", "label": "N車", "kind": "student" },
-    
+    { "prefix": "E", "label": "E車", "kind": "student" }
   ],
   "otherLabel": "其他"
 }
